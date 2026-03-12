@@ -9,9 +9,7 @@ const agentIdInput = document.getElementById("agentIdInput");
 const loginError = document.getElementById("loginError");
 const verifyBtn = document.getElementById("verifyBtn");
 
-// 🔒 WORKSHOP ENTRY WINDOW (31 Jan 2026 – IST)
-const WORKSHOP_START = new Date("2026-03-14T09:00:00+05:30");
-const WORKSHOP_END   = new Date("2026-03-14T16:00:00+05:30");
+
 
 /* 🔓 unlock audio (browser autoplay fix) */
 document.addEventListener("click", () => {
@@ -142,4 +140,5 @@ verifyBtn.addEventListener("click", async () => {
   await wait(500);
   await typeLine(briefingTerminal, "STATUS: ACTIVE");
 });
+
 
